@@ -1,8 +1,8 @@
 <table>
   <tr>
-    <th>Requirement</th>
-    <th>Description</th>
-    <th>Functional/Non-Functional</th>
+    <th><h3>Requirement</h3></th>
+    <th><h3>Description</h3></th>
+    <th><h3>Functional/Non-Functional</h3></th>
   </tr>
 
   <tr>
