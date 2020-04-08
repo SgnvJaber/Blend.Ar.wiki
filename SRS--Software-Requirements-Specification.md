@@ -1,17 +1,87 @@
-<table style="width:100%">
+<table>
   <tr>
-    <th>Firstname</th>
-    <th>Lastname</th>
-    <th>Age</th>
+    <th>Requirement</th>
+    <th>Description</th>
+    <th>Functional/Non-Functional</th>
   </tr>
+
   <tr>
-    <td>Jill</td>
-    <td>Smith</td>
-    <td>50</td>
+    <td>Browser Support</td>
+    <td>The website will support all the main browsers:Explorer,Microsoft Edge,Safari,Chrome,Firefox.</td>
+    <td>functional</td>
   </tr>
+
   <tr>
-    <td>Eve</td>
-    <td>Jackson</td>
-    <td>94</td>
+    <td>Avilablity</td>
+    <td>The website will be available 24/7</td>
+    <td>functional</td>
   </tr>
+
+  <tr>
+    <td>The number of users who can sign up</td>
+    <td>Max 100</td>
+    <td>functional</td>
+  </tr>
+  
+<tr>
+    <td>Audio recording</td>
+    <td>The website will support recording your voice for testing accent,will supoort mp3 files</td>
+    <td>functional</td>
+</tr>
+
+<tr>
+    <td>The number of options for closed questions</td>
+    <td>minmum-2,maximum-6</td>
+    <td>functional</td>
+</tr>
+
+<tr>
+    <td>The website will supoort modifying and adding questions on the webpage</td>
+    <td>The admin can add and remove questions,also the quiz will not be a pdf file,rather on the actual webpage</td>
+    <td>functional</td>
+</tr>
+
+<tr>
+    <td>Easy to modify for non web developer</td>
+    <td>Editing the pages will be easy for admin</td>
+    <td>Non-Functional</td>
+</tr>
+
+<tr>
+    <td>Seperation bewtween quiz questions</td>
+    <td>There will be a clear separations between the quiz sections </td>
+    <td>non-functional</td>
+</tr>
+
+<tr>
+    <td>Sign-up</td>
+    <td>Signing up for the site will be easy</td>
+    <td>non-functional</td>
+</tr>
+
+<tr>
+    <td>Support for viewing grade</td>
+    <td>After taking the quiz,the user will be able to see his grade,American question immediately,other questions will tak time </td>
+    <td>non functional</td>
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 </table>
