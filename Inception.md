@@ -1,1 +1,1 @@
-![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Concept%20map.png?raw=true)
+na
