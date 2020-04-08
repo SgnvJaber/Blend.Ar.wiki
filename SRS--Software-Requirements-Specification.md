@@ -65,7 +65,11 @@
     <td>non functional</td>
 </tr>
 
-
+<tr>
+    <td>Recording size</td>
+    <td>up to 20mb</td>
+    <td>functional</td>
+</tr>
 
 
 
