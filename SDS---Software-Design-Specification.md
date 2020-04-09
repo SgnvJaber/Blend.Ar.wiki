@@ -22,7 +22,7 @@
     <td>Failing the entire project...dissatisfied customer!</td>
     <td>34</td>
     <td>VH-very high</td>
-    <td>2-orange</td>
+<td><img src="https://github.com/SgnvJaber/Blend.Ar/blob/master/orange.png?raw=true"" style="width:200px; height:auto;">2</td>
     <td>Use outside sorces and tutorial,test sample codes on Wix and understand its platform.</td>
 </tr>
   <tr>
@@ -33,8 +33,8 @@
     <td>The participants won't be able to see their grades and response,problems for the Admin in managing the exams...</td>
   <td>60</td>
     <td>M-Medium</td>
-    <td>3-Yellow</td>
-    <td>Study tutorial and guides online regarding Databases,use the holiday as a time saver and test Firebase platform as a base</td>
+<td><img src="https://github.com/SgnvJaber/Blend.Ar/blob/master/yellow.jpg?raw=true"" style="width:200px; height:auto;">3</td>    
+<td>Study tutorial and guides online regarding Databases,use the holiday as a time saver and test Firebase platform as a base</td>
     
   </tr>
 
@@ -48,7 +48,7 @@
     
 <td>25</td>
     <td>H-high</td>
-    <td>4-green</td>
+    <td><img src="https://github.com/SgnvJaber/Blend.Ar/blob/master/green.png?raw=true"" style="width:200px; height:auto;">4</td>
     <td>Maintain negotiations and proposing alternatives, explain things beforehand and try keeping in contact.</td>
   </tr>
 
@@ -60,7 +60,7 @@
     <td>The admin won't be able to update questions,features will be come outdated over time...</td>
     <td>27</td>
     <td>H-high</td>
-    <td>3-yellow</td>
+    <td><img src="https://github.com/SgnvJaber/Blend.Ar/blob/master/yellow.jpg?raw=true"" style="width:200px; height:auto;">3</td>
     <td>Provied clickable buttons for admin only for easy modification also provide him with manuals and maps</td>
   </tr>
 
@@ -72,7 +72,7 @@
     <td>The new pages(the add-ons) will look out of place and not won't match with the site's design</td>
      <td>44</td>
     <td>M-Medium</td>
-    <td>3-yellow</td>
+    <td><img src="https://github.com/SgnvJaber/Blend.Ar/blob/master/yellow.jpg?raw=true"" style="width:200px; height:auto;">3</td>
     <td>Using the original website as a source try to mimic the actual design as much as possible</td>
   </tr>
 
@@ -84,7 +84,7 @@
     <td>Failing to understand the client's demands</td>
     <td>10</td>
     <td>H-high</td>
-    <td>4-green</td>
+    <td><img src="https://github.com/SgnvJaber/Blend.Ar/blob/master/green.png?raw=true"" style="width:200px; height:auto;">4</td>
     <td>Using Zoom App for online meetings,WhatsApp's group calls..slack app and other social media apps</td>
   </tr>
 
@@ -96,7 +96,7 @@
     <td>Will create delays and hardship in maintaining deadlines</td>
     <td>55</td>
     <td>M-Medium</td>
-    <td>3-Yellow</td>
+    <td><img src="https://github.com/SgnvJaber/Blend.Ar/blob/master/yellow.jpg?raw=true"" style="width:200px; height:auto;">3</td>
     <td>Keep in contact with the team all the time,use any spare time and try to stay balanced</td>
   </tr>
 
