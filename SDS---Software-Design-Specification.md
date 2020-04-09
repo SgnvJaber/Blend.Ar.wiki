@@ -22,7 +22,7 @@
     <td>Failing the entire project...dissatisfied customer!</td>
     <td>34</td>
     <td>VH-very high</td>
-    <td bgcolor="#FF0000">2-orange</td>
+    <td>2-orange</td>
     <td>Use outside sorces and tutorial,test sample codes on Wix and understand its platform.</td>
 </tr>
   <tr>
