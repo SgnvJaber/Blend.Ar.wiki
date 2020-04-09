@@ -40,24 +40,28 @@
 
 <tr>
    <td>3</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Changes in requirements and demands</td>
+     <td>The organization tends to change their demands and features,satisfying and accepting all changes might cause 
+    delays and hardships</td>
+   <td>Firas Abu-Snenah</td>
+    <td>Might create a lack of satisfaction and bad experience</td>
+    
+<td>25</td>
+    <td>H-high</td>
+    <td>4-green</td>
+    <td>Maintain negotiations and proposing alternatives, explain things beforehand and try keeping in contact.</td>
   </tr>
 
 <tr>
    <td>4</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>The website must support easy modification</td>
+    <td>The add-ons must be easy to used and opened to change i.e:easy to update exam</td>
+     <td>Saed Jaber</td>
+    <td>The admin won't be able to update questions,features will be come outdated over time...</td>
+    <td>27</td>
+    <td>H-high</td>
+    <td>3-yellow</td>
+    <td>Provied clickable buttons for admin only for easy modification also provide him with manuals and maps</td>
   </tr>
 
 <tr>
