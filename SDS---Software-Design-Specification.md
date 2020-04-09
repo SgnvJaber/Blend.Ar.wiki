@@ -22,7 +22,7 @@
     <td>Failing the entire project...dissatisfied customer!</td>
     <td>34</td>
     <td>VH-very high</td>
-    <td style="background-color:orange">2</td>
+    <td background-color:#F6F6F6>2</td>
     <td></td>
 
 </tr>
