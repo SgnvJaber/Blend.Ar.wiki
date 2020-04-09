@@ -4,16 +4,14 @@
 ## 
 <table>
   <tr>
-    <th><h3>Sort By Priority</h3></th>
-    <th><h3>Description</h3></th>
-    <th><h3>Owner</h3></th>
-    <th><h3>Prob(%)</h3></th>
-    <th><h3>Impact(L,M,H,VH)</h3></th>
-    <th><h3>Risk Code</h3></th>
-    <th><h3>Mitigation Plan/Contingency Plan</h3></th>
-
-
-
+    <th><h4>Sort By Priority</h4></th>
+    <th><h4>Description</h4></th>
+    <th><h4>Owner</h4></th>
+    <th><h4>PossibleImpact</h4></th>
+    <th><h4>Prob(%)</h4></th>
+    <th><h4>Impact(L,M,H,VH)</h4></th>
+    <th><h4>Risk Code</h4></th>
+    <th><h4>Mitigation Plan/Contingency Plan</h4></th>
   </tr>
   <tr>
     <td></td>
