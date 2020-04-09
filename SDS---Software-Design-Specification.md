@@ -22,20 +22,20 @@
     <td>Failing the entire project...dissatisfied customer!</td>
     <td>34</td>
     <td>VH-very high</td>
-    <td background-color:#F6F6F6>2</td>
-    <td></td>
-
+    <td>2-orange</td>
+    <td>Use outside sorces and tutorial,test sample codes on Wix and understand its platform.</td>
 </tr>
-
   <tr>
    <td>2</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Complexity in creating and managing a Database</td>
+    <td>Creating a new sign-up page and connecting it to a Data-base might cause difficulty</td>
+   <td>Ameer Hadad</td>
+    <td>The participants won't be able to see their grades and response,problems for the Admin in managing the exams...</td>
+  <td>60</td>
+    <td>M-Medium</td>
+    <td>3-Yellow</td>
+    <td>Study tutorial and guides online regarding Databases,use the holiday as a time saver and test Firebase platform as a base</td>
+    
   </tr>
 
 <tr>
