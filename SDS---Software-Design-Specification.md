@@ -90,7 +90,7 @@
 
 <tr>
    <td>7</td>
-    <td>Unforsenn circumstances</td>
+    <td>Unforseen circumstances</td>
      <td>Unpredictable challenges might arise such as different tasks and time restraint</td>
     <td>Duha</td>
     <td>Will create delays and hardship in maintaining deadlines</td>
