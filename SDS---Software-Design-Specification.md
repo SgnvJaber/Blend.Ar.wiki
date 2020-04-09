@@ -5,9 +5,10 @@
 <table>
   <tr>
     <th><h4>Sort By Priority</h4></th>
+    <th><h4>The Risk</h4></th>
     <th><h4>Description</h4></th>
     <th><h4>Owner</h4></th>
-    <th><h4>PossibleImpact</h4></th>
+    <th><h4>Possible Impact</h4></th>
     <th><h4>Prob(%)</h4></th>
     <th><h4>Impact(L,M,H,VH)</h4></th>
     <th><h4>Risk Code</h4></th>
@@ -15,12 +16,13 @@
   </tr>
   <tr>
     <td>1</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Complication in merging the new features withthe pre-existing website.</td>
+     <td>We are supposed to add more features to a website that was built using Wix.</td>
+     <td>All the Team</td>
+    <td>Failing the entire project...dissatisfied customer!</td>
+    <td>34</td>
+    <td>VH-very high</td>
+    <td style="background-color:orange">2</td>
     <td></td>
 
 </tr>
