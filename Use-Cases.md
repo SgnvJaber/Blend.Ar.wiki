@@ -1,7 +1,7 @@
 ![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Use%20case%20diagram.png?raw=true)
 <table>
   <tr>
-    <th><h3>User Case</h3></th>
+    <th><h3>Use Case</h3></th>
     <th><h3>Description</h3></th>
   </tr>
   <tr>
