@@ -66,112 +66,39 @@
 
 <tr>
    <td>5</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Failing in Keeping the website original design</td>
+    <td>When adding the new features the website style and design should need to remain the same</td>
+    <td>Ameer Jaber</td>
+    <td>The new pages(the add-ons) will look out of place and not won't match with the site's design</td>
+     <td>44</td>
+    <td>M-Medium</td>
+    <td>3-yellow</td>
+    <td>Using the original website as a source try to mimic the actual design as much as possible</td>
   </tr>
 
 <tr>
    <td>6</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>limited meetings</td>
+     <td>The lack of face-to-face meeting might create misunderstandings and miscommunication</td>
+    <td>Abed Netsha</td>
+    <td>Failing to understand the client's demands</td>
+    <td>10</td>
+    <td>H-high</td>
+    <td>4-green</td>
+    <td>Using Zoom App for online meetings,WhatsApp's group calls..slack app and other social media apps</td>
   </tr>
 
 <tr>
    <td>7</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Unforsenn circumstances</td>
+     <td>Unpredictable challenges might arise such as different tasks and time restraint</td>
+    <td>Duha</td>
+    <td>Will create delays and hardship in maintaining deadlines</td>
+    <td>55</td>
+    <td>M-Medium</td>
+    <td>3-Yellow</td>
+    <td>Keep in contact with the team all the time,use any spare time and try to stay balanced</td>
   </tr>
 
-<tr>
-   <td>8</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
 
-<tr>
-   <td>9</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-
-<tr>
-   <td>10</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-
-<tr>
-   <td>11</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-
-<tr>
-   <td>12</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-
-<tr>
-   <td>13</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-
-<tr>
-   <td>14</td>
-    <td></td>
-     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
- 
 </table>
