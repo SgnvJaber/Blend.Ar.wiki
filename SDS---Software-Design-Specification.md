@@ -16,56 +16,121 @@
 
   </tr>
   <tr>
-    <td>Log-in</td>
-    <td>The Users/Admin will be able to sign in to the site,and access members features.</td>
-  </tr>
+    <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
 
   <tr>
-    <td>Solve Exam</td>
-    <td>The users will be able to solve posted exams.</td>
+   <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td>Record Audio</td>
-    <td>Both Admin and Users will be able to record their voice,post a recording.</td>
+   <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
 <tr>
-    <td>Listen to recording</td>
-    <td>Both Admin and Users will be able to listen to posted recording.</td>
+   <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 <tr>
-    <td>Contact</td>
-    <td>Both Admin and Users will be able to Contact each others.</td>
+    <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 <tr>
-    <td>The website will supoort modifying and adding questions on the webpage</td>
-    <td>The admin can add and remove questions,also the quiz will not be a pdf file,rather on the actual webpage.</td>
+     <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 <tr>
-    <td>Post Exam</td>
-    <td>The Admin will be able to post exams on the site.</td>
+   <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 <tr>
-    <td>Verify Password</td>
-    <td>The Database will check if the password entered is valid. </td>
+   <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 <tr>
-    <td>Display Login Error</td>
-    <td>In case of a login error,an error message will be displayed accordingly.</td>
+   <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 <tr>
-    <td>Registration</td>
-    <td>Sign up for a new account.</td>
+   <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 <tr>
-    <td>View Grade</td>
-    <td>Users will be able to view their exam grade when available.</td>
+   <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 <tr>
-    <td>Modify Exam</td>
-    <td>The Admin will be able to modify the posted exam questions.</td>
+   <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 <tr>
-    <td>Set Grade</td>
-    <td>The Admin will be able to post/update an exam's grade.</td>
+   <td></td>
+    <td></td>
+     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 </table>
