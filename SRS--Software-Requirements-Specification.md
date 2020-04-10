@@ -25,7 +25,7 @@
   
 <tr>
     <td>Audio recording</td>
-    <td>The website will support recording your voice for testing accent,will supoort mp3 files.</td>
+    <td>The website will support recording your voice for testing accent,will support mp3 files.</td>
     <td>Functional</td>
 </tr>
 
