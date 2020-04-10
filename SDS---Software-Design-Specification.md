@@ -80,7 +80,7 @@
    <td>6</td>
     <td>limited meetings</td>
      <td>The lack of face-to-face meeting might create misunderstandings and miscommunication</td>
-    <td>Abdalla Natsheh</td>
+    <td>Abdallah Natsheh</td>
     <td>Failing to understand the client's demands</td>
     <td>10</td>
     <td>H-high</td>
@@ -92,7 +92,7 @@
    <td>7</td>
     <td>Unforseen circumstances</td>
      <td>Unpredictable challenges might arise such as different tasks and time restraint</td>
-    <td>Duha Cusiane</td>
+    <td>Duha Kiswani</td>
     <td>Will create delays and hardship in maintaining deadlines</td>
     <td>55</td>
     <td>M-Medium</td>
