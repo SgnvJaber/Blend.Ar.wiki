@@ -7,7 +7,7 @@
 
   <tr>
     <td>Browser Support</td>
-    <td>The website will support all the main browsers:Explorer,Microsoft Edge,Safari,Chrome,Firefox.</td>
+    <td>The website will support all the main browsers:Microsoft Edge,Safari,Chrome,Firefox.</td>
     <td>Functional</td>
   </tr>
 
