@@ -5,5 +5,5 @@
 ### * Direct practice with language speakers and establishing interpersonal relationships.
 ## The Project:
 ### * The project is about adding more features for an already existing site.
-### * The new features will include a sign up page and addinarticipating in quiz.
+### * The new features will include a sign up page and Quiz sections.
 ### * The quiz is will mainly be composed of  three sections:Closed Questions,Opened Questions,and Recording analysis.
