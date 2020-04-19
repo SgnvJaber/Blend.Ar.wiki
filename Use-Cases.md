@@ -59,7 +59,7 @@
 </tr>
 </table>
 <br>## USE CASES TEMPLATE COOMING SOON!</br>
-<div>
+<div><h3>
 Name – A clear verb/noun or actor/verb/noun descriptor that communicates the scope of the use case.
 Brief Description – A brief paragraph of text describing the scope of the use case.
 Actors – A list of the types of users who can engage in the activities described in the use case. Actor names should not correspond to job titles.
@@ -69,6 +69,6 @@ Alternate Flows – Capture the less common user/system interactions, such as b
 Exception Flows – The things that can happen that prevent the user from achieving their goal, such as providing an incorrect username and password.
 Post Conditions – Anything that must be true when the use case is complete.
 
-</div>
+</h3></div>
 
 
