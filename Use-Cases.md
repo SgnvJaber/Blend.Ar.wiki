@@ -1,4 +1,4 @@
-![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Use%20case%20diagram.png?raw=true)
+![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Use%20Case%20Diagram.png?raw=true)
 <table>
   <tr>
     <th><h3>Use Case</h3></th>
