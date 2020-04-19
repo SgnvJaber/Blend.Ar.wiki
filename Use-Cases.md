@@ -60,15 +60,39 @@
 </table>
 <br>## USE CASES TEMPLATE COOMING SOON!</br>
 <div><h3>
-Name – A clear verb/noun or actor/verb/noun descriptor that communicates the scope of the use case.
-Brief Description – A brief paragraph of text describing the scope of the use case.
-Actors – A list of the types of users who can engage in the activities described in the use case. Actor names should not correspond to job titles.
-Preconditions – Anything the solution can assume to be true when the use case begins.
-Basic Flow – The set of steps the actors take to accomplish the goal of the use case. A clear description of what the system does in response to each user action.
-Alternate Flows – Capture the less common user/system interactions, such as being on a new computer and answering a security question.
-Exception Flows – The things that can happen that prevent the user from achieving their goal, such as providing an incorrect username and password.
-Post Conditions – Anything that must be true when the use case is complete.
-
+Name – Log-in
+Brief Description – The Users/Admin will be able to sign in to the site,and access members features.
+Actors – User,Admin.
+Preconditions – The log in page is available,an waiting for user and password input.
+Basic Flow – The User/Admin fill in user and password,The database will verify if the password inputed is valid.
+Alternate Flows – Wrong password inputed,typing the password again is required.
+Exception Flows – Providing an incorrect username and password.
+Post Conditions – The user successfully signed in,will be navigated to profile page.
 </h3></div>
-
-
+<div><h3>
+2
+</h3></div>
+<div><h3>
+3
+</h3></div>
+<div><h3>
+4
+</h3></div>
+<div><h3>
+5
+</h3></div>
+<div><h3>
+6
+</h3></div>
+<div><h3>
+7
+</h3></div>
+<div><h3>
+8
+</h3></div>
+<div><h3>
+9
+</h3></div>
+<div><h3>
+10
+</h3></div>
