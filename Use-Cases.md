@@ -58,16 +58,16 @@
     <td>The Admin will be able to post/update an exam's grade.</td>
 </tr>
 </table>
-<br>## USE CASES TEMPLATE COOMING SOON!</br>
+<br>## USE CASES TEMPLATE Will be Updated SOON!</br>
 <div><h3>
-Name – Log-in
-Brief Description – The Users/Admin will be able to sign in to the site,and access members features.
-Actors – User,Admin.
-Preconditions – The log in page is available,an waiting for user and password input.
-Basic Flow – The User/Admin fill in user and password,The database will verify if the password inputed is valid.
-Alternate Flows – Wrong password inputed,typing the password again is required.
-Exception Flows – Providing an incorrect username and password.
-Post Conditions – The user successfully signed in,will be navigated to profile page.
+<br>Name – Log-in</br>
+<br>Brief Description – The Users/Admin will be able to sign in to the site,and access members features.</br>
+<br>Actors – User,Admin.</br>
+<br>Preconditions – The log in page is available,an waiting for user and password input.</br>
+<br>Basic Flow – The User/Admin fill in user and password,The database will verify if the password inputed is valid.</br>
+<br>Alternate Flows – Wrong password inputed,typing the password again is required.</br>
+<br>Exception Flows – Providing an incorrect username and password.</br>
+<br>Post Conditions – The user successfully signed in,will be navigated to profile page.</br>
 </h3></div>
 <div><h3>
 2
