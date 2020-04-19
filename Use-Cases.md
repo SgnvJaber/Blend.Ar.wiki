@@ -5,60 +5,60 @@
     <th><h3>Description</h3></th>
   </tr>
   <tr>
-    <td>Log-in</td>
-    <td>The Users/Admin will be able to sign in to the site,and access members features.</td>
+    <td><b>Log-in</b></td>
+    <td><b>The Users/Admin will be able to sign in to the site,and access members features.</td>
   </tr>
 
   <tr>
-    <td>Solve Exam</td>
-    <td>The users will be able to solve posted exams.</td>
+    <td><b>Solve Exam</b></td>
+    <td><b>The users will be able to solve posted exams.</b></td>
   </tr>
   <tr>
-    <td>Record Audio</td>
-    <td>Both Admin and Users will be able to record their voice,post a recording.</td>
+    <td><b>Record Audio</b></td>
+    <td><b>Both Admin and Users will be able to record their voice,post a recording.</b></td>
   </tr>
 <tr>
-    <td>Listen to recording</td>
-    <td>Both Admin and Users will be able to listen to posted recording.</td>
+    <td><b>Listen to recording</b></td>
+    <td><b>Both Admin and Users will be able to listen to posted recording.</b></td>
 </tr>
 <tr>
-    <td>Contact</td>
-    <td>Both Admin and Users will be able to Contact each others.</td>
+    <td><b>Contact</b></td>
+    <td><b>Both Admin and Users will be able to Contact each others.</b></td>
 </tr>
 <tr>
-    <td>The website will supoort modifying and adding questions on the webpage</td>
-    <td>The admin can add and remove questions,also the quiz will not be a pdf file,rather on the actual webpage.</td>
+    <td><b>The website will supoort modifying and adding questions on the webpage</b></td>
+    <td><b>The admin can add and remove questions,also the quiz will not be a pdf file,rather on the actual webpage.</b></td>
 </tr>
 <tr>
-    <td>Post Exam</td>
-    <td>The Admin will be able to post exams on the site.</td>
+    <td><b>Post Exam</b></td>
+    <td><b>The Admin will be able to post exams on the site.</b></td>
 </tr>
 <tr>
-    <td>Verify Password</td>
-    <td>The Database will check if the password entered is valid. </td>
+    <td><b>Verify Password</td>
+    <td><b>The Database will check if the password entered is valid. </b></td>
 </tr>
 <tr>
-    <td>Display Login Error</td>
-    <td>In case of a login error,an error message will be displayed accordingly.</td>
+    <td><b>Display Login Error</b></td>
+    <td><b>In case of a login error,an error message will be displayed accordingly.</b></td>
 </tr>
 <tr>
-    <td>Registration</td>
-    <td>Sign up for a new account.</td>
+    <td><b>Registration</b></td>
+    <td><b>Sign up for a new account.</b></td>
 </tr>
 <tr>
-    <td>View Grade</td>
-    <td>Users will be able to view their exam grade when available.</td>
+    <td><b>View Grade</b></td>
+    <td><b>Users will be able to view their exam grade when available.</b></td>
 </tr>
 <tr>
-    <td>Modify Exam</td>
-    <td>The Admin will be able to modify the posted exam questions.</td>
+    <td><b>Modify Exam</b></td>
+    <td><b>The Admin will be able to modify the posted exam questions.</b></td>
 </tr>
 <tr>
-    <td>Set Grade</td>
-    <td>The Admin will be able to post/update an exam's grade.</td>
+    <td><b>Set Grade</b></td>
+    <td><b>The Admin will be able to post/update an exam's grade.</b></td>
 </tr>
 </table>
-<br>## USE CASES TEMPLATE Will be Updated SOON!</br>
+<br><b>## USE CASES TEMPLATE Will be Updated SOON!</b></br>
 <div><h3>
 <br>Name – Log-in</br>
 <br>Brief Description – The Users/Admin will be able to sign in to the site,and access members features.</br>
