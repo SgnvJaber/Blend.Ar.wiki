@@ -95,9 +95,10 @@
 <br>(4)He won't be able to redo the section</br>
 <br>(5)The examinee will have to wait for his grade</br>
 </b></td>
-   <td><b></b></td>
-   <td><b></b></td>
+   <td><b>The examinee enters an empty page because the admin deleted the exam</b></td>
+   <td><b>The examinee will get grade for the closed section and wait for his grade to be update for the other sections</b></td>
 </tr>
+
 <tr>
 <td><b>View Grade</b></td>
    <td><b>Users will be able to view their exam grade when available.</b></td>
@@ -106,6 +107,8 @@
    <td><b><br>(1)The examinee click on "view grade"</br><br>(2)The grade will be displayed if available</br></b></td>
    <td><b>(1)The examinee click on "view grade"</br><br>(2)The grade is not available.
    <br>(3)The examinee will have to check again another time for his grade to be updated...</br></b></td>
+   <td><b>The Admin is yet to update the examinee grade</b></td>
+   <td><b>The examinee got a replay for his grade(A score or "check later" message)</b></td>
 </tr>
 <tr>
  <td><b>Record Audio</b></td>
@@ -125,7 +128,8 @@
 <br>(3)The database storage is full./br>
 <br>(4)An error message will be sent to the admin,to update storage...</br>
 </b></td>
-   <td><b></b></td>
+   <td><b>No recording/microphone is available to post recording </b></td>
+   <td><b>A play button is availabe to be clicked/A new recording is stored in the database</b></td>
 </tr>
 <tr>
  <td><b>Listen to recording</b></td>
@@ -141,8 +145,8 @@
 <br>(1)The current recording is replaced by a new recording </br>
 <br>(2)Clicking the play button will play the new recording</br>
 </b></td>
-   <td><b></b></td>
-   <td><b></b></td>
+   <td><b>The Admin deleted the recording,the user can't listen to the main recording</b></td>
+   <td><b>The third section in the exam is done.</b></td>
 </tr>
 <tr>
 <td><b>Contact</b></td>
@@ -159,7 +163,8 @@
 <br>(2)The Users will leave his contact information</br>
 <br>(3)The Admin provide in auto replay message</br>
 </b></td>
-   <td><b></b></td>
+   <td><b>Wrong mail was provided...contact failed</b></td>
+<td><b>An email has waitting for replay</b></td>
 </tr>
 <tr>
   <td><b>Post Exam/Modify Exam</b></td>
@@ -171,7 +176,6 @@
 <br>(2)Clicking on change question will give the admin an option to change it</br>
 <br>(3)clicking on add question will give the admin an option to add a new question</br>
 <br>(4)clicking on edit answer will give the admin an option to change the answer or the closed section</br>
-
 </b></td>
    <td><b>
 <br>(1)Clicking on delete exam will delete all the questions</br>
