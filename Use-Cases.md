@@ -181,8 +181,8 @@
 <br>(1)Clicking on delete exam will delete all the questions</br>
 <br>(2)The admin will add new questions or keep it empty</br>
 </b></td>
-   <td><b></b></td>
-   <td><b></b></td>
+   <td><b>Connection error,failed to save changes...</b></td>
+   <td><b>An exam has been updated</b></td>
 </tr>
 <tr>
 <td><b>Set Grade</b></td>
@@ -198,8 +198,9 @@
    <td><b>
 <br>(1)The Admin view the exam and check it</br>
 <br>(2)The Admin will update the grade at a later date</br>
-
 </b></td>
-   <td><b></b></td>
+<td><b>The Admin "forgets" to update grade</b></td>
+<td><b>The user will get a replay for his grade</b></td>
+
 </tr>
  </table>
