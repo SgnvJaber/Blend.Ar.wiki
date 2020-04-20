@@ -1,5 +1,6 @@
 ![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Use%20Case-Diagram.png?raw=true)
 <table>
+<caption><b>Use Cases</b></caption>
 <tr>
     <th><h3>Use Case</h3></th>
     <th><h3>Description</h3></th>
@@ -56,7 +57,7 @@
 </table>
 
 <table>
-<caption>USE CASES TEMPLATE Will be Updated SOON!</caption>
+<caption><b>Use Case Template</b></caption>
   <tr>
   <th><h3>Name</h3></th>
   <th><h3>Brief Description</h3></th>
@@ -73,7 +74,7 @@
    <td><b>User,Admin.</b></td>
    <td><b>The log in page is available,an waiting for user and password input.</b></td>
    <td><b><br>(1)The User/Admin fill in user and password</br>
-   <br>(2)The database will verify if the password inputed is valid.<br>
+   <br>(2)The database will verify if the password inputed is valid.</br>
    <br>(3)If the password is correct will be navigated to profile page<br></b>
 </td>
    <td><b><br>(1)Wrong password inputed</br><br>(2)typing the password again is required.</br></b></td>
@@ -119,7 +120,7 @@
    <td><b>
 <br>(1)The record audio button is clicked</br>
 <br>(2)A recording is passed on as an input</br>
-<br>(3)If successful the recording will be stored in the database/br>
+<br>(3)If successful the recording will be stored in the database</br>
 <br>(4)The Admin will be able to view the recording in the database</br>
   </b></td>
    <td><b>
