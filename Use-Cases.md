@@ -72,46 +72,93 @@
    <td><b>The Users/Admin will be able to sign in to the site,and access members features.</b></td>
    <td><b>User,Admin.</b></td>
    <td><b>The log in page is available,an waiting for user and password input.</b></td>
-   <td><b>The User/Admin fill in user and password,The database will verify if the password inputed is valid.</b></td>
-   <td><b>rong password inputed,typing the password again is required.</b></td>
+   <td><b><br>(1)The User/Admin fill in user and password</br>
+   <br>(2)The database will verify if the password inputed is valid.<br>
+   <br>(3)If the password is correct will be navigated to profile page<br></b>
+</td>
+   <td><b><br>(1)Wrong password inputed</br><br>(2)typing the password again is required.</br></b></td>
    <td><b>Providing an incorrect username and password.</b></td>
    <td><b>The user successfully signed in,will be navigated to profile page.</b></td>
 </tr>
 <tr>
 <td><b>Solve Exam</b></td>
    <td><b>The users will be able to solve posted exams.</b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
+   <td><b>Users</b></td>
+   <td><b>The Users entered the "public exams" or the "special exams" page,the user is about to start answering the questions</b></td>
+   <td><b><br>(1)The User chooses his answer from a given options</br>
+<br>(2)Submit his answer</br>
+<br>(3)Get his result</br>
+<br>(4)Move on to the next section and follows the same steps</b></td>
+   <td><b><br>(1)The examinee fail the first section</br>
+<br>(2)The examinee will have to redo the section</br>
+<br>(3)if examinee fail second section or the third section</br>
+<br>(4)He won't be able to redo the section</br>
+<br>(5)The examinee will have to wait for his grade</br>
+</b></td>
    <td><b></b></td>
    <td><b></b></td>
 </tr>
 <tr>
+<td><b>View Grade</b></td>
+   <td><b>Users will be able to view their exam grade when available.</b></td>
+   <td><b>Users</b></td>
+   <td><b>The examinee submitted his answers for a given exam and successfully signed in to his profile</b></td>
+   <td><b><br>(1)The examinee click on "view grade"</br><br>(2)The grade will be displayed if available</br></b></td>
+   <td><b>(1)The examinee click on "view grade"</br><br>(2)The grade is not available.
+   <br>(3)The examinee will have to check again another time for his grade to be updated...</br></b></td>
+</tr>
+<tr>
  <td><b>Record Audio</b></td>
    <td><b>Both Admin and Users will be able to record their voice,post a recording.</b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
+   <td><b>Users,Admin</b></td>
+   <td><b><br>Examinee-has reached the third section and is required to record his audio/post recording</br>
+   <br>Admin-already logged in and identified about to post a recording.</br></b></td>
+   <td><b>
+<br>(1)The record audio button is clicked</br>
+<br>(2)A recording is passed on as an input</br>
+<br>(3)If successful the recording will be stored in the database/br>
+<br>(4)The Admin will be able to view the recording in the database</br>
+  </b></td>
+   <td><b>
+<br>(1)The record audio button is clicked</br>
+<br>(2)A recording is passed on as an input</br>
+<br>(3)The database storage is full./br>
+<br>(4)An error message will be sent to the admin,to update storage...</br>
+</b></td>
    <td><b></b></td>
 </tr>
 <tr>
  <td><b>Listen to recording</b></td>
    <td><b>Both Admin and Users will be able to listen to posted recording.</b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
+   <td><b>Users,Admin</b></td>
+   <td><b>The recording has been successfully recorded </b></td>
+   <td><b>
+<br>(1)The examinee will be able to listen to his recording only by clicking the play button</br>
+<br>(2)The Admin will be able to listen to his recording by  clicking the play button in the same page</br>
+<br>(3)The Admin can view any recoding in the database as well</br>
+</b></td>
+   <td><b>
+<br>(1)The current recording is replaced by a new recording </br>
+<br>(2)Clicking the play button will play the new recording</br>
+</b></td>
    <td><b></b></td>
    <td><b></b></td>
 </tr>
 <tr>
 <td><b>Contact</b></td>
    <td><b>Both Admin and Users will be able to Contact each others.</b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
+   <td><b>Users,Admin</b></td>
+   <td><b>The Website is online</b></td>
+   <td><b>
+<br>(1)The Users can contact the organization by clicking on the contact page</br>
+<br>(2)The Users will leave his contact information</br>
+<br>(3)The Admin receive the contact information and replays to the user</br>
+</b></td>
+   <td><b>
+<br>(1)The Users can contact the organization by clicking on the contact page</br>
+<br>(2)The Users will leave his contact information</br>
+<br>(3)The Admin provide in auto replay message</br>
+</b></td>
    <td><b></b></td>
 </tr>
 <tr>
@@ -148,15 +195,7 @@
    <td><b></b></td>
    <td><b></b></td>
 </tr>
-<tr>
-<td><b>View Grade</b></td>
-   <td><b>Users will be able to view their exam grade when available.</b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-</tr>
+
 <tr>
 <td><b>Modify Exam</b></td>
    <td><b>The Admin will be able to modify the posted exam questions.</b></td>
