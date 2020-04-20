@@ -162,49 +162,38 @@
    <td><b></b></td>
 </tr>
 <tr>
-  <td><b>Post Exam</b></td>
+  <td><b>Post Exam/Modify Exam</b></td>
    <td><b>The Admin will be able to post exams on the site.</b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-</tr>
-<tr>
+   <td><b>Admin</b></td>
+   <td><b>The Admin is successfully logged in and identified and is viewing the exam page</b></td>
+   <td><b>
+<br>(1)Special Buttons will appear for admin only</br>
+<br>(2)Clicking on change question will give the admin an option to change it</br>
+<br>(3)clicking on add question will give the admin an option to add a new question</br>
+<br>(4)clicking on edit answer will give the admin an option to change the answer or the closed section</br>
 
-<td><b>Registration</b></td>
-   <td><b>Sign up for a new account.</b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-</tr>
-
-<tr>
-<td><b>Modify Exam</b></td>
-   <td><b>The Admin will be able to modify the posted exam questions.</b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
+</b></td>
+   <td><b>
+<br>(1)Clicking on delete exam will delete all the questions</br>
+<br>(2)The admin will add new questions or keep it empty</br>
+</b></td>
    <td><b></b></td>
    <td><b></b></td>
 </tr>
 <tr>
 <td><b>Set Grade</b></td>
    <td><b>The Admin will be able to post/update an exam's grade.</b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
+   <td><b>Admin</b></td>
+   <td><b>The Admin is connected to the database/exams location and viewing an exam</b></td>
+   <td><b>
+<br>(1)The Admin view the exam and check it</br>
+<br>(2)The Admin will calculate the grade</br>
+<br>(3)The Admin will set the grade to given exam</br>
+<br>(4)The User can view his  grade on said exam</br>
+</b></td>
    <td><b></b></td>
    <td><b></b></td>
 </tr>
-
-
-
-
-
-
-
-
  </table>
 
 
