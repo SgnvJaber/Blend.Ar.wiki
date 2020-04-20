@@ -191,7 +191,11 @@
 <br>(3)The Admin will set the grade to given exam</br>
 <br>(4)The User can view his  grade on said exam</br>
 </b></td>
-   <td><b></b></td>
+   <td><b>
+<br>(1)The Admin view the exam and check it</br>
+<br>(2)The Admin will update the grade at a later date</br>
+
+</b></td>
    <td><b></b></td>
 </tr>
  </table>
