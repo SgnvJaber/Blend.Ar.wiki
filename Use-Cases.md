@@ -26,10 +26,6 @@
     <td><b>Both Admin and Users will be able to Contact each others.</b></td>
 </tr>
 <tr>
-    <td><b>The website will supoort modifying and adding questions on the webpage</b></td>
-    <td><b>The admin can add and remove questions,also the quiz will not be a pdf file,rather on the actual webpage.</b></td>
-</tr>
-<tr>
     <td><b>Post Exam</b></td>
     <td><b>The Admin will be able to post exams on the site.</b></td>
 </tr>
