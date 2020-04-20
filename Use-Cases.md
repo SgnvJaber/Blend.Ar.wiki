@@ -77,7 +77,7 @@
    <br>(2)The database will verify if the password inputed is valid.</br>
    <br>(3)If the password is correct will be navigated to profile page<br></b>
 </td>
-   <td><b><br>(1)Wrong password inputed</br><br>(2)typing the password again is required.</br></b></td>
+   <td><b><br>(1)Wrong password provided.</br><br>(2)typing the password again is required.</br></b></td>
    <td><b>Providing an incorrect username and password.</b></td>
    <td><b>The user successfully signed in,will be navigated to profile page.</b></td>
 </tr>
