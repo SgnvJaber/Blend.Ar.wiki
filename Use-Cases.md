@@ -169,24 +169,7 @@
    <td><b></b></td>
 </tr>
 <tr>
-<td><b>Verify Password</b></td>
-   <td><b>The Database will check if the password entered is valid.</b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-</tr>
-<tr>
-<td><b>Display Login Error</b></td>
-   <td><b>In case of a login error,an error message will be displayed accordingly.</b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-   <td><b></b></td>
-</tr>
-<tr>
+
 <td><b>Registration</b></td>
    <td><b>Sign up for a new account.</b></td>
    <td><b></b></td>
