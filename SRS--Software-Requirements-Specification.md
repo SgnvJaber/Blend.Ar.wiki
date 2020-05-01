@@ -39,11 +39,21 @@
     <td>The website will supoort modifying and adding questions on the webpage</td>
     <td>The admin can add and remove questions,also the quiz will not be a pdf file,rather on the actual webpage.</td>
     <td>Functional</td>
+
+
 </tr>
+<tr>
+    <td>Sign-up</td>
+    <td>Signing up for the site will be done using Google authentication.</td>
+    <td>Functional</td>
+</tr>
+
 
 <tr>
     <td>Easy to modify for non web developer</td>
-    <td>Editing the pages will be easy for admin.</td>
+    <td><br>Editing the pages will be easy for admin,editing buttons will show up in less than 15 seconds</br>
+    <br>Adding or removing questions will not exceed 10 clicks of button</br>
+</td>
     <td>Non-Functional</td>
 </tr>
 
@@ -53,11 +63,7 @@
     <td>Non-Functional</td>
 </tr>
 
-<tr>
-    <td>Sign-up</td>
-    <td>Signing up for the site will be easy.</td>
-    <td>Non-Functional</td>
-</tr>
+
 
 <tr>
     <td>Support for viewing grade</td>
