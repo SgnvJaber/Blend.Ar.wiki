@@ -168,7 +168,7 @@
 <td><b>An email has waitting for replay</b></td>
 </tr>
 <tr>
-  <td><b>Post Exam/Modify Exam</b></td>
+  <td><b>Construct exam</b></td>
    <td><b>The Admin will be able to post exams on the site.</b></td>
    <td><b>Admin</b></td>
    <td><b>The Admin is successfully logged in and identified and is viewing the exam page</b></td>
