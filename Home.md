@@ -1,4 +1,4 @@
-![](https://github.com/SgnvJaber/Blend.Ar/blob/master/logo.jpg?raw=true)
+![](https://github.com/SgnvJaber/Blend.Ar/blob/master/logo_updated.jpg?raw=true)
 ## What is Blend.Ar?
 ### * Blend.Ar is an organization that offers speacial courses for learning the Arabic language.
 ### * Learning Arabic language and understanding the culture from within through an innovative model.
