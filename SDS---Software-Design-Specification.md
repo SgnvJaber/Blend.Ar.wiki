@@ -1,3 +1,5 @@
+FIXING THE DIAGRAMS SOON!
+
 ![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Concept%20map.png?raw=true)
 ## 
 ![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Database%20Flow.png?raw=true)
