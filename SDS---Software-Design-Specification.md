@@ -1,10 +1,6 @@
 FIXING THE DIAGRAMS SOON!
 
-![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Concept%20map.png?raw=true)
-## 
 ![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Database%20Flow.png?raw=true)
-## 
-![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Data_Base_flow2.png?raw=true)
 ## 
 ![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Impact%20Matrix-Risks.jpg?raw=true)
 ## 
