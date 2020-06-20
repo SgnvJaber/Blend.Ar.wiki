@@ -24,12 +24,6 @@
   </tr>
   
 <tr>
-    <td>Audio recording</td>
-    <td>The website will support recording your voice for testing accent,will support mp3 files.</td>
-    <td>Functional</td>
-</tr>
-
-<tr>
     <td>The number of options for closed questions</td>
     <td>Minmum-2,Maximum-6.</td>
     <td>Functional</td>
