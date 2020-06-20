@@ -1,4 +1,4 @@
-![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Use%20case%20diagram%202020.png?raw=true)
+![](https://github.com/SgnvJaber/Blend.Ar/blob/master/Use%20case%20diagram%202020%20new.png?raw=true)
 <table>
 <caption><b>Use Cases</b></caption>
 <tr>
@@ -15,8 +15,8 @@
     <td><b>The users will be able to solve posted exams.</b></td>
   </tr>
   <tr>
-    <td><b>Record Audio</b></td>
-    <td><b>Both Admin and Users will be able to record their voice,post a recording.</b></td>
+    <td><b>Upload Audio</b></td>
+    <td><b>Admin will be able to upload voice recording.</b></td>
   </tr>
 <tr>
     <td><b>Listen to recording</b></td>
@@ -43,16 +43,8 @@
     <td><b>Sign up for a new account.</b></td>
 </tr>
 <tr>
-    <td><b>View Grade</b></td>
-    <td><b>Users will be able to view their exam grade when available.</b></td>
-</tr>
-<tr>
     <td><b>Modify Exam</b></td>
     <td><b>The Admin will be able to modify the posted exam questions.</b></td>
-</tr>
-<tr>
-    <td><b>Set Grade</b></td>
-    <td><b>The Admin will be able to post/update an exam's grade.</b></td>
 </tr>
 </table>
 
