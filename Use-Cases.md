@@ -26,10 +26,7 @@
     <td><b>Contact</b></td>
     <td><b>Both Admin and Users will be able to Contact each others.</b></td>
 </tr>
-<tr>
-    <td><b>Post Exam</b></td>
-    <td><b>The Admin will be able to post exams on the site.</b></td>
-</tr>
+
 <tr>
     <td><b>Verify Password</td>
     <td><b>The Database will check if the password entered is valid. </b></td>
