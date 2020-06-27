@@ -157,24 +157,6 @@
 <td><b>An email has waitting for replay</b></td>
 </tr>
 <tr>
-  <td><b>Construct exam</b></td>
-   <td><b>The Admin will be able to post exams on the site.</b></td>
-   <td><b>Admin</b></td>
-   <td><b>The Admin is successfully logged in and identified and is viewing the exam page</b></td>
-   <td><b>
-<br>(1)Special Buttons will appear for admin only</br>
-<br>(2)Clicking on change question will give the admin an option to change it</br>
-<br>(3)clicking on add question will give the admin an option to add a new question</br>
-<br>(4)clicking on edit answer will give the admin an option to change the answer or the closed section</br>
-</b></td>
-   <td><b>
-<br>(1)Clicking on delete exam will delete all the questions</br>
-<br>(2)The admin will add new questions or keep it empty</br>
-</b></td>
-   <td><b>Connection error,failed to save changes...</b></td>
-   <td><b>An exam has been updated</b></td>
-</tr>
-<tr>
 <td><b>Set Grade</b></td>
    <td><b>The Admin will be able to post/update an exam's grade.</b></td>
    <td><b>Admin</b></td>
